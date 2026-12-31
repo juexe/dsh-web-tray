@@ -15,13 +15,7 @@ DeepSeek Harness 官方桌面版基于 Electron，内存与进程开销大，且
 
 ## 安装
 
-使用 winget 安装：
-
-```powershell
-winget install Juexe.DshWebTray
-```
-
-或从 [GitHub Releases](https://github.com/juexe/dsh-web-tray/releases) 下载 `dsh-web-tray-<版本>-setup.exe` 安装。程序安装在 `%LOCALAPPDATA%\Programs\dsh-web-tray`，无需管理员权限。
+从 [GitHub Releases](https://github.com/juexe/dsh-web-tray/releases) 下载 `dsh-web-tray-<版本>-setup.exe` 安装。程序安装在 `%LOCALAPPDATA%\Programs\dsh-web-tray`，无需管理员权限。
 
 安装后从开始菜单启动。若启动时 `PATH` 中尚未安装 `dsh`，托盘会保持运行并提示，安装后在右键菜单点击「启动服务」即可。卸载时会先停止托盘再移除程序文件，`data/` 目录中的配置、日志与浏览器数据会保留。
 
@@ -72,7 +66,7 @@ winget install JRSoftware.InnoSetup
 .\packaging\build.ps1
 ```
 
-产物与 SHA256 校验文件输出到 `dist/`，winget 清单与发布流程见 [`packaging/README.md`](packaging/README.md)。
+产物与 SHA256 校验文件输出到 `dist/`，安装包构建与发布流程见 [`packaging/README.md`](packaging/README.md)。
 
 运行冒烟测试：
 
